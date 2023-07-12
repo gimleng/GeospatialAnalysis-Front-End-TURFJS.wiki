@@ -1,4 +1,4 @@
-## :icecream: **Tutorial**: How to upload and store ShapeFile in PostgreSQL on GeoServer
+**Tutorial**: How to upload and store ShapeFile in PostgreSQL on GeoServer
 
 1. Set up Postgis extension for PostgresQL in Pgadmin 
 
